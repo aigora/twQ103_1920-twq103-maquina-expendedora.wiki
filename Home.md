@@ -1,10 +1,11 @@
-Welcome to the twQ103_1920-twq103-maquina-expendedora wiki!
+
 
 ![](https://github.com/aigora/twQ103_1920-twq103-maquina-expendedora/blob/master/Images/logo.png)
+
 Al iniciar el programa, el usuario se encuentra con un menú de opciones que le permite comprar productos, ver su carro, pagar o simplemente abandonar el programa. Los objetivos iniciales eran crear un programa con múltiples funcionalidades que permitiera al usuario adquirir diferentes productos de un stock invariable, además de poder consultar su carro actual y por último, realizar el pago de la compra. Como resultado final hemos alcanzado dichos objetivos además de incluir varios bucles que permiten encadenar usuarios una vez haya terminado su compra el anterior o realizar pagos con cantidades inferiores al precio hasta que el pago sea igual o mayor que el precio y devuelva el dinero restante.
 
 
-En nuestro código encontramos la función: "void banner()" que se usa cada vez que haya un usuario nuevo para dar la bienvenida.
+En nuestro código encontramos la función: `void banner()` que se usa cada vez que haya un usuario nuevo para dar la bienvenida.
 
 Respecto a la función principal es un "int main" donde encontramos un menú de opciones programado con un “do- while”. En primera instancia, el usuario se encuentra con el menú inicial, donde se le pregunta si quiere realizar una compra, ver su carrito, pagar o salir del programa. 
 
